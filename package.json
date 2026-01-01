@@ -1,0 +1,19 @@
+{
+  "name": "agent-protocol",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:sdk": "npm run build -w packages/agent-sdk",
+    "build:runtime": "npm run build -w packages/agent-runtime",
+    "build:demo": "npm run build -w packages/demo-app",
+    "dev:demo": "npm run dev -w packages/demo-app",
+    "start:demo": "npm run start -w packages/demo-app",
+    "cli": "node packages/agent-runtime/dist/cli.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
