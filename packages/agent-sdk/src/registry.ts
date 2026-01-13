@@ -19,7 +19,7 @@ function schemaToJson(schema: z.ZodTypeAny): Record<string, unknown> {
  * The registry builds the manifest and provides handler lookup.
  */
 export class CapabilityRegistry {
-    private capabilities: Map<string, CapabilityDefinition> = new Map();
+    private readonly capabilities: Map<string, CapabilityDefinition> = new Map();
     private appName: string;
     private appVersion: string;
 
