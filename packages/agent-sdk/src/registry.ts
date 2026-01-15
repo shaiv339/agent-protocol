@@ -107,7 +107,7 @@ export class CapabilityRegistry {
     /**
      * Get all registered capability IDs.
      */
-    listIds(): string[] {
+    listIds(): Array<string> {
         return Array.from(this.capabilities.keys());
     }
 }
