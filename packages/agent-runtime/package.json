@@ -1,0 +1,21 @@
+{
+    "name": "agent-runtime",
+    "version": "1.0.0",
+    "main": "dist/index.js",
+    "bin": {
+        "agent-runtime": "dist/cli.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "cli": "node dist/cli.js",
+        "verify": "node dist/verify_audit.js"
+    },
+    "dependencies": {
+        "agent-sdk": "1.0.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.4.0",
+        "@types/node": "^20.0.0"
+    }
+}
