@@ -115,6 +115,7 @@ export class PolicyEngine {
         }
     }
 
+    /** Returns a shallow copy of the current session state. */
     getSessionState() {
         return { ...this.sessionState };
     }
