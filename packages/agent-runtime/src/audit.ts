@@ -20,7 +20,7 @@ export class AuditLogger {
         }
         this.logFile = path.join(this.logDir, `audit_${sessionId}.jsonl`);
 
-        // Generate or load keypair for ed25519 signing
+        // Generate or load keypair
         const keyDir = path.join(process.cwd(), '.keys');
         if (!fs.existsSync(keyDir)) fs.mkdirSync(keyDir, { recursive: true });
 
