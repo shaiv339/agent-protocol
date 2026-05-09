@@ -11,7 +11,7 @@ export class AuditLogger {
     private logFile: string;
     private privateKey: crypto.KeyObject;
     private publicKey: crypto.KeyObject;
-    private prevHash: string = '0'.repeat(64); // Genesis hash
+    private prevHash: string = '0'.repeat(64); // genesis block sentinel
 
     constructor(sessionId: string) {
         this.logDir = path.join(process.cwd(), 'logs');
