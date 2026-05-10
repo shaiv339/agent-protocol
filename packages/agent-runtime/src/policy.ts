@@ -49,7 +49,8 @@ export class PolicyEngine {
         context: { totalPrice?: number },
     ): { allowed: boolean; requiresApproval: boolean; reason?: string } {
         // Check spending limit
-        if (context.totalPrice && capability.id.includes('place_order')) {
+        const isPlaceOrder = capability.id.includes('place_order');
+        if (context.totalPrice && isPlaceOrder) {
             if (context.totalPrice > this.config.max_total_usd) {
                 return {
                     allowed: false,
