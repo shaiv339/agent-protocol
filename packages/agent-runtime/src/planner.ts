@@ -1,4 +1,3 @@
-/** RuleBasedPlanner — executes capability steps in sequence with policy checks. */
 import type { Manifest, ManifestCapability } from 'agent-sdk';
 import crypto from 'crypto';
 
