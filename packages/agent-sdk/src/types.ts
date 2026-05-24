@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-// ─── Risk Level — low | medium | high ───────────────────────────────
+// ─── Risk Level ──────────────────────────────────────────────────────
 export type RiskLevel = 'low' | 'medium' | 'high';
 
 // ─── Capability Endpoint ─────────────────────────────────────────────
